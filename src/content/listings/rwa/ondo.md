@@ -10,7 +10,7 @@ website: "https://ondo.finance"
 github: "https://github.com/ondoprotocol"
 docs: "https://docs.ondo.finance"
 pricing: "paid"
-status: "stable"
+status: "trending"
 dateAdded: 2026-01-15
 featured: false
 ---
